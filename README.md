@@ -6,7 +6,7 @@ I build machine learning for decisions that carry real risk: credit models that 
 
 - 🧪 **AI reliability:** statistically sound evaluation of LLMs and agents before they reach production
 - 🤖 **AI agents in regulated finance:** measuring and governing what agents do, not just what they say
-- 🏦 **Background:** PD/LGD, scorecards, model validation, and model risk management in banking and fintech
+- 🏦 **Background:** credit risk modeling, model validation, and model risk management in banking and fintech
 
 ### Projects
 
